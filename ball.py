@@ -4,6 +4,7 @@ import game_framework
 import random
 import common
 
+
 class Ball:
     image = None
 
